@@ -1,0 +1,55 @@
+[colors]
+ansi = [
+    "0b0b0b",
+    "f38ba8",
+    "a6e3a1",
+    "f9e2af",
+    "a594fd",
+    "cba6f7",
+    "94e2d5",
+    "fcfcfc",
+]
+background = "0b0b0b"
+brights = [
+    "45475a",
+    "f38ba8",
+    "a6e3a1",
+    "f9e2af",
+    "a594fd",
+    "cba6f7",
+    "94e2d5",
+    "b4befe",
+]
+compose_cursor = "f5e0dc"
+cursor_bg = "fcfcfc"
+cursor_fg = "0b0b0b"
+foreground = "fcfcfc"
+scrollbar_thumb = "1b1b1b"
+selection_bg = "fcfcfc"
+selection_fg = "0b0b0b"
+split = "45475a"
+visual_bell = "fab387"
+
+[colors.tab_bar]
+background = "1b1b1b"
+inactive_tab_edge = "1b1b1b"
+
+[colors.tab_bar.active_tab]
+bg_color = "0b0b0b"
+fg_color = "fcfcfc"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "45475a"
+fg_color = "fcfcfc"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "fcfcfc"
+fg_color = "0b0b0b"
+
+[colors.tab_bar.new_tab]
+bg_color = "45475a"
+fg_color = "fcfcfc"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "fcfcfc"
+fg_color = "0b0b0b"
